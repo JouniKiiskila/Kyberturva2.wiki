@@ -28,17 +28,23 @@ Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki mu
 Tietoturvallisuuden ylläpito on osa riskenhallntaa. Siihen kuuluu riskien tunnistaminen (etsiminen, assesment), niiden vaikutusten arviointi (mitä vaikuttaa, jos vahinko tapahtuu, evaluation) sekä miten riskeihin reagoidaan. (counter measures).
 
 ## Riskikartoitus
-Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua. -> realisoituneet riskit ja potentiaaliset riskit
+Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua. -> realisoituneet riskit ja potentiaaliset riskit sekä tulevaisuus  eli uhkakuvat
 
 ## Vaikutusten arviointi
 Mitä vahingon tapahtuminen aiheuttaa organisaatiolle. Luokitus apuna:
 
-* Hyväksyttävä riski
-* Tavanomainen riski
-* Sietämätön riski
+* Hyväksyttävä riski -> ei vaikutusta toimintaan
+* Tavanomainen riski -> haittaa toimintaa, taloudellisia menetyksiä
+* Sietämätön riski -> toiminta keskeytyy tai päättyy kokonaan, suuria taloudellisia menetyksiä, kenties konkurssi
 
 Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
 
+## Riskin realisoitumisen todennäköisyys
+Miten usein riski todennäköisesti realisoituu esim.
 
-
+* Äärimmäisen harvoin 0 pistettä
+* Noin viiden vuoden sisällä 1 pistettä
+* Vuoden-parin välein 2 pistettä
+* Useammin 3 pistettä
  
+![Riskienevaluointitaulukko](https://user-images.githubusercontent.com/77729162/187872590-cec1359a-1aa7-4d79-9b15-93efc1182d21.png)
