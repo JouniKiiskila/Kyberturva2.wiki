@@ -62,3 +62,5 @@ Riskeihin voi (ainakin ISO standardien mukaan) reagoida ainoastaan 3:lla tavalla
 # RASEKO:n tietojärjestelmät
 
 Rasekolla on n. 400 yksittäistä työasemaa, joitakin omia palvelimia sekä pilveen sijoitettuja tietojärjestelmiä. RASEKO:n tietotekniset palvelut ylläpitävät kampusalueen verkkoja. Internet-yhteyksistä vastaa 3 vuoden välein kilpailutettava operaattori.
+
+![Rasekon Tietojärjestelmät](https://user-images.githubusercontent.com/77729162/187894843-ba2d0783-002d-4445-a4f9-f6c9efaeebbd.png)
