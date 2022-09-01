@@ -48,3 +48,16 @@ Miten usein riski todennäköisesti realisoituu esim.
 * Useammin 4 pistettä
  
 ![Riskienevaluointitaulukko](https://user-images.githubusercontent.com/77729162/187872590-cec1359a-1aa7-4d79-9b15-93efc1182d21.png)
+
+Organisaation ylin johto määrittelee hyväksyttävän riskin rajat eli kuinka yleinen tai vaikutuksiltaan suur rsk vodaan hyväksyä.
+
+## Rskehin varautuminen
+
+Riskeihin voi (ainakin ISO standardien mukaan) reagoida ainoastaan 3:lla tavalla.
+
+* Hyväksytään riski, otetaan tietosest rsk, koska vahnko on vaaraton ta äärmmäsen harvnanen.
+* Penennetään rskä, tehdään varatomenptetä, ette vahnkoa sattus -> varaudutaan
+* Siirretään riski jonkun muun kannettavaks -> ulkoistaminen ta vakuutukset
+
+
+
