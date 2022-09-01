@@ -22,7 +22,7 @@ Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse
 Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja
 
 ## Kiistämättömyys (Nonrepudiation)
-Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.
+Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä. -> lokijärjestelmät ja sähkönen tunnstus el autentkaato (authentcaton)
 
 
  
