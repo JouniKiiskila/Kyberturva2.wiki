@@ -56,5 +56,5 @@ Organisaation ylin johto määrittelee hyväksyttävän riskin rajat eli kuinka 
 Riskeihin voi (ainakin ISO standardien mukaan) reagoida ainoastaan 3:lla tavalla.
 
 * Hyväksytään riski, otetaan tietosesti riski, koska vahinko on vaaraton tai äärimmäisen harvinainen.
-* Pienennetään riskiä, tehdään varatomenptetä, ette vahinkoa sattuisi -> varaudutaan
+* **Pienennetään riskiä**, tehdään varatomenptetä, ette vahinkoa sattuisi -> varaudutaan
 * Siirretään riski jonkun muun kannettavaksi -> ulkoistaminen tai vastuuvakuutukset
