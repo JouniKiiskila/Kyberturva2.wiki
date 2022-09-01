@@ -22,7 +22,23 @@ Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse
 Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja
 
 ## Kiistämättömyys (Nonrepudiation)
-Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä. -> lokijärjestelmät ja sähkönen tunnstus el autentkaato (authentcaton)
+Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä. -> lokijärjestelmät ja sähkönen tunnstus el autentkaato (authentcaton).
+
+# Riskien hallinta
+Tietoturvallisuuden ylläpito on osa riskenhallntaa. Siihen kuuluu riskien tunnistaminen (etsiminen, assesment), niiden vaikutusten arviointi (mitä vaikuttaa, jos vahinko tapahtuu, evaluation) sekä miten riskeihin reagoidaan. (counter measures).
+
+## Riskikartoitus
+Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua. -> realisoituneet riskit ja potentiaaliset riskit
+
+## Vaikutusten arviointi
+Mitä vahingon tapahtuminen aiheuttaa organisaatiolle. Luokitus apuna:
+
+* Hyväksyttävä riski
+* Tavanomainen riski
+* Sietämätön riski
+
+Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
+
 
 
  
