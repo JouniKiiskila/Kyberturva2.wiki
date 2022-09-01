@@ -4,6 +4,10 @@ Tietoturvan klassiseen määritelmään kuuluu 3 osa-aluetta:
 2. Eheys (Integrity)
 3. Käytettävyys (Availibility)
 
+Nykyisin ajatellaan, että näiden lisäksi on huolehdittava myös
+
+4. Pääsynvalvonnasta (Access control)
+5. Kiistämättömyydestä (Nonrepudiation) 
  
 
  
