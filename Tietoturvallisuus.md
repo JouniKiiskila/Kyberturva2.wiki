@@ -18,6 +18,11 @@ Tiedot ovat paikkaansa pitäviä ja liittyvät toisiinsa oikealla tavalla.
 ## Käytettävyys (Availibility)
 Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse häviämään tai yhteydet tietovarastoihin eivät katkea liian pitkäksi ajaksi.
 
-## Pääsynvalvonnasta (Access control)
-Ulkopuoliset henkilöt eivät pääse luvatta käyttämään
+## Pääsynvalvonta (Access control)
+Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja
+
+## Kiistämättömyys (Nonrepudiation)
+Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.
+
+
  
