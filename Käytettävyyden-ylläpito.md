@@ -19,4 +19,7 @@ Inkrementaalivarmistuksessa palautetaan ensin täysvarmistus ja kaikki inkrement
 
 Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden säilyttämistä voidaan turvata:
 1. Vikasietoisilla levyalijärjestelmillä -> **RAID** (Reduntant Array of Inexpensive Disks), esim. peilaus (mirroring) tai kahdennus (duplexing)
-[RAID](https://fi.wikipedia.org/wiki/RAID_(tietotekniikka))
+
+[RAID-tasot wikipediassa](https://en.wikipedia.org/wiki/Standard_RAID_levels)
+
+2. Ryvästämällä palvelimia (clustering): samat tiedot tallennetaan useampaan eri palvelimen muodostamaan ryväkseen eli klusteriin. Tiedot voidaan tallentaa samanaikaisesti tai siten, että päivitys tapahtuu yhteen palvelimeen, josta kopioidaan muihin palvelimiin (replikointi, replication)
